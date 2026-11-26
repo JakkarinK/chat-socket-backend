@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Yarn 4 (keep releases, ignore cache/state)
+.yarn/*
+!.yarn/releases
+!.yarn/patches
+!.yarn/plugins
+.pnp.*
